@@ -1,0 +1,9 @@
+[submodule "my_pkgbuilds"]
+	path = my_pkgbuilds
+	url = ssh://git@codeberg.org/Vaishnav-Sabari-Girish/pkgbuilds.git
+[submodule "my_apkbuilds"]
+	path = my_apkbuilds
+	url = ssh://git@codeberg.org/Vaishnav-Sabari-Girish/apkbuilds.git
+[submodule "my_coprs"]
+	path = my_coprs
+	url = ssh://git@codeberg.org/Vaishnav-Sabari-Girish/coprs.git
