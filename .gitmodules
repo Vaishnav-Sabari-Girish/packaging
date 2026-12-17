@@ -7,3 +7,6 @@
 [submodule "my_coprs"]
 	path = my_coprs
 	url = ssh://git@codeberg.org/Vaishnav-Sabari-Girish/coprs.git
+[submodule "homebrew-taps"]
+	path = homebrew-taps
+	url = ssh://git@codeberg.org/Vaishnav-Sabari-Girish/homebrew-taps.git
