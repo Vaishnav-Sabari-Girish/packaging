@@ -10,3 +10,6 @@
 [submodule "homebrew-taps"]
 	path = homebrew-taps
 	url = ssh://git@codeberg.org/Vaishnav-Sabari-Girish/homebrew-taps.git
+[submodule "my_obs_opensuse"]
+	path = my_obs_opensuse
+	url = ssh://git@codeberg.org/Vaishnav-Sabari-Girish/my_obs_opensuse.git
